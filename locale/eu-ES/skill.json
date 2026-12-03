@@ -1,0 +1,21 @@
+{
+  "skill_id": "ovos-skill-my-devices.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-devices",
+  "package_name": "ovos-skill-my-devices",
+  "pip_spec": "ovos-skill-my-devices",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Nire gailuak",
+  "description": "Galdetu laguntzaileari partekatzen duen beste gailuei buruz: sinkronizatu orain, noiz egin zuen azkenekoz eta zein gailurekin dagoen.",
+  "examples": [
+    "Sinkronizatu nire beste gailuekin",
+    "Noiz sinkronizatu zinen azkenekoz?",
+    "Zein gailurekin zaude?"
+  ],
+  "tags": [
+    "sync",
+    "devices",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/dev/icon.png"
+}

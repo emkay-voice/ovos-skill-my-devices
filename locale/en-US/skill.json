@@ -1,0 +1,21 @@
+{
+  "skill_id": "ovos-skill-my-devices.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-devices",
+  "package_name": "ovos-skill-my-devices",
+  "pip_spec": "ovos-skill-my-devices",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "My devices",
+  "description": "Ask the assistant about the other devices it shares with: sync now, when it last did, and which devices it is together with.",
+  "examples": [
+    "Sync with my other devices",
+    "When did you last sync?",
+    "Which devices are you together with?"
+  ],
+  "tags": [
+    "sync",
+    "devices",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/dev/icon.png"
+}

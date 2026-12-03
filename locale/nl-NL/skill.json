@@ -1,0 +1,21 @@
+{
+  "skill_id": "ovos-skill-my-devices.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-devices",
+  "package_name": "ovos-skill-my-devices",
+  "pip_spec": "ovos-skill-my-devices",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mijn apparaten",
+  "description": "Vraag de assistent naar de andere apparaten waarmee hij deelt: nu synchroniseren, wanneer hij dat het laatst deed, en met welke apparaten hij samen is.",
+  "examples": [
+    "Synchroniseer met mijn andere apparaten",
+    "Wanneer heb je het laatst gesynchroniseerd?",
+    "Met welke apparaten ben je samen?"
+  ],
+  "tags": [
+    "sync",
+    "devices",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/dev/icon.png"
+}

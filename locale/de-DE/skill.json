@@ -1,0 +1,21 @@
+{
+  "skill_id": "ovos-skill-my-devices.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-devices",
+  "package_name": "ovos-skill-my-devices",
+  "pip_spec": "ovos-skill-my-devices",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Meine Geräte",
+  "description": "Frag den Assistenten nach den anderen Geräten, mit denen er teilt: jetzt abgleichen, wann zuletzt, und mit welchen Geräten er zusammen ist.",
+  "examples": [
+    "Gleich mit meinen anderen Geräten ab",
+    "Wann hast du zuletzt abgeglichen?",
+    "Mit welchen Geräten bist du zusammen?"
+  ],
+  "tags": [
+    "sync",
+    "devices",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/dev/icon.png"
+}
