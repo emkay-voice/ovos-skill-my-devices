@@ -280,7 +280,7 @@ def main():
             "package_name": "ovos-skill-my-devices", "pip_spec": "ovos-skill-my-devices", "license": "Apache-2.0",
             "author": "emkay-voice", "name": table["name"], "description": table["description"],
             "examples": table["examples"], "tags": ["sync", "devices", "emkay"],
-            "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/dev/icon.png",
+            "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/main/icon.png",
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(L)} languages")
 

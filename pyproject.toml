@@ -30,7 +30,7 @@ test = ["pytest"]
 Homepage = "https://github.com/emkay-voice/ovos-skill-my-devices"
 Issues = "https://github.com/emkay-voice/ovos-skill-my-devices/issues"
 Emkay = "https://github.com/emkay-voice/emkay"
-Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/dev/icon.png"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/main/icon.png"
 
 [project.entry-points."opm.skill"]
 "ovos-skill-my-devices.emkay-voice" = "ovos_skill_my_devices:MyDevicesSkill"
