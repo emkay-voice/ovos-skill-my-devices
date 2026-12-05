@@ -261,6 +261,144 @@ L["eu-ES"] = {
  "examples": ["Sinkronizatu nire beste gailuekin", "Noiz sinkronizatu zinen azkenekoz?", "Zein gailurekin zaude?"],
 }
 
+# Swedish and Norwegian Bokmål are machine translated (emkay-voice/design#3)
+L['sv-SE'] = {
+ "name": "Mina enheter",
+ "description": "Fråga assistenten om de andra enheterna den delar med: synka nu, när den senast gjorde det, och vilka enheter den är tillsammans med.",
+ "sync_now.intent": [
+  "(synkronisera|synka) (nu|med mina andra enheter|med de andra)",
+  "hämta (nytt|det nya) från mina (andra |)enheter",
+  "(uppdatera|kom i takt) med mina andra enheter"
+ ],
+ "last_sync.intent": [
+  "när synkroniserade du senast",
+  "är du i takt med (de andra|mina andra enheter)",
+  "när hörde du senast från mina andra enheter"
+ ],
+ "devices.intent": [
+  "vilka enheter (är du tillsammans med|delar du med)",
+  "(vilka|hur många) enheter har (jag|vi)",
+  "vem är du tillsammans med"
+ ],
+ "syncing.dialog": [
+  "Jag hämtar nytt från dina andra enheter.",
+  "Låt mig komma i takt med de andra."
+ ],
+ "synced.dialog": [
+  "Klart. Jag är i takt med {others}.",
+  "Nu är jag i takt med {others}."
+ ],
+ "offline.dialog": [
+  "Jag kan inte nå dina andra enheter just nu. Jag försöker igen.",
+  "De andra är utom räckhåll just nu, men jag kommer ikapp senare."
+ ],
+ "last_sync.dialog": [
+  "Jag var senast i takt med de andra {when}.",
+  "Jag hörde senast från dina andra enheter {when}."
+ ],
+ "not_yet.dialog": [
+  "Jag har inte varit i takt med de andra än."
+ ],
+ "devices.dialog": [
+  "Jag är tillsammans med {names}.",
+  "Vi är {count} till: {names}."
+ ],
+ "devices_none.dialog": [
+  "Inga andra enheter har gått med än."
+ ],
+ "alone.dialog": [
+  "Jag delar inte med andra enheter än. Du kan ställa in det i kontrollpanelen, under Mina enheter."
+ ],
+ "no_plugin.dialog": [
+  "Jag kan inte dela med andra enheter här: synk-pluginet är inte installerat."
+ ],
+ "and.dialog": [
+  "och"
+ ],
+ "ago_now.dialog": [
+  "nyss"
+ ],
+ "ago_minutes.dialog": [
+  "för {n} minuter sedan"
+ ],
+ "ago_hours.dialog": [
+  "för {n} timmar sedan"
+ ],
+ "examples": [
+  "Synkronisera med mina andra enheter",
+  "När synkroniserade du senast?",
+  "Vilka enheter är du tillsammans med?"
+ ]
+}
+L['nb-NO'] = {
+ "name": "Mine enheter",
+ "description": "Spør assistenten om de andre enhetene den deler med: synk nå, når den sist gjorde det, og hvilke enheter den er sammen med.",
+ "sync_now.intent": [
+  "(synkroniser|synk) (nå|med mine andre enheter|med de andre)",
+  "hent (nytt|det nye) fra mine (andre |)enheter",
+  "(oppdater|kom i takt) med mine andre enheter"
+ ],
+ "last_sync.intent": [
+  "når synkroniserte du sist",
+  "er du i takt med (de andre|mine andre enheter)",
+  "når hørte du sist fra mine andre enheter"
+ ],
+ "devices.intent": [
+  "hvilke enheter (er du sammen med|deler du med)",
+  "(hvilke|hvor mange) enheter har (jeg|vi)",
+  "hvem er du sammen med"
+ ],
+ "syncing.dialog": [
+  "Jeg henter nytt fra de andre enhetene dine.",
+  "La meg komme i takt med de andre."
+ ],
+ "synced.dialog": [
+  "Ferdig. Nå er jeg i takt med {others}.",
+  "Da er jeg i takt med {others}."
+ ],
+ "offline.dialog": [
+  "Jeg får ikke kontakt med de andre enhetene dine akkurat nå. Jeg prøver igjen.",
+  "De andre er utenfor rekkevidde akkurat nå, men jeg tar det igjen senere."
+ ],
+ "last_sync.dialog": [
+  "Jeg var sist i takt med de andre {when}.",
+  "Jeg hørte sist fra de andre enhetene dine {when}."
+ ],
+ "not_yet.dialog": [
+  "Jeg har ikke vært i takt med de andre ennå."
+ ],
+ "devices.dialog": [
+  "Jeg er sammen med {names}.",
+  "Vi er {count} til: {names}."
+ ],
+ "devices_none.dialog": [
+  "Ingen andre enheter har blitt med ennå."
+ ],
+ "alone.dialog": [
+  "Jeg deler ikke med andre enheter ennå. Det kan du sette opp i kontrollpanelet under Mine enheter."
+ ],
+ "no_plugin.dialog": [
+  "Jeg kan ikke dele med andre enheter her: synk-pluginen er ikke installert."
+ ],
+ "and.dialog": [
+  "og"
+ ],
+ "ago_now.dialog": [
+  "akkurat nå"
+ ],
+ "ago_minutes.dialog": [
+  "for {n} minutter siden"
+ ],
+ "ago_hours.dialog": [
+  "for {n} timer siden"
+ ],
+ "examples": [
+  "Synkroniser med mine andre enheter",
+  "Når synkroniserte du sist?",
+  "Hvilke enheter er du sammen med?"
+ ]
+}
+
 SKILL_ID = "ovos-skill-my-devices.emkay-voice"
 NOT_FILES = ("name", "description", "examples")
 

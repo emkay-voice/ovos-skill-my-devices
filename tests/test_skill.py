@@ -92,7 +92,7 @@ def test_offline_is_said_kindly(setup):
 
 def test_every_language_has_every_file_and_the_same_values():
     langs = sorted(p.name for p in (ROOT / "locale").iterdir())
-    assert len(langs) == 12
+    assert len(langs) == 14  # the 12 OVOS ones, plus Swedish and Norwegian Bokmål
     english = {p.name: p.read_text() for p in (ROOT / "locale/en-US").iterdir()}
     for lang in langs:
         files = {p.name: p.read_text() for p in (ROOT / "locale" / lang).iterdir()}
