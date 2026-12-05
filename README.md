@@ -1,5 +1,8 @@
 # <img src='icon.png' width='50' height='50' style='vertical-align:bottom'/> My devices
 
+> **Concept** – an idea being tried out: built, but not yet used day to day.
+> It may change a lot, or be dropped. Not in the Emkay store yet.
+
 Ask the assistant about the other devices it shares with – the work PC, the
 living room, the old tablet in the bedroom.
 
