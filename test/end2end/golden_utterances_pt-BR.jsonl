@@ -1,0 +1,9 @@
+{"utterance": "com quais dispositivos você está", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "com quais dispositivos você compartilha", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "quais dispositivos eu tenho", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "quando você sincronizou pela última vez", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "você está em dia com os outros", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "você está em dia com meus outros dispositivos", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "sincronizar agora", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "sincroniza com meus outros dispositivos", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "sincronizar com os outros", "lang": "pt-BR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}

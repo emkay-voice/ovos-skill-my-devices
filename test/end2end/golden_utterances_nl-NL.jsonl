@@ -1,0 +1,9 @@
+{"utterance": "met welke apparaten ben je samen", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "met welke apparaten deel je", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "welke apparaten heb ik", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "wanneer heb je het laatst gesynchroniseerd", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "ben je gelijk met de anderen", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "ben je gelijk met mijn andere apparaten", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "synchroniseer nu", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "synchroniseer met mijn andere apparaten", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "synchroniseer met de anderen", "lang": "nl-NL", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}

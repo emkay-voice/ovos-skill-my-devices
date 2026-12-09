@@ -1,0 +1,9 @@
+{"utterance": "vilka enheter är du tillsammans med", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "vilka enheter delar du med", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "vilka enheter har jag", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "när synkroniserade du senast", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "är du i takt med de andra", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "är du i takt med mina andra enheter", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "synkronisera nu", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "synka med mina andra enheter", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "synkronisera med de andra", "lang": "sv-SE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}

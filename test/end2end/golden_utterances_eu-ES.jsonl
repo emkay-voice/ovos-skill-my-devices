@@ -1,0 +1,9 @@
+{"utterance": "zein gailurekin zaude", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "zein gailurekin partekatzen duzu", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "zein gailu ditut", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "noiz sinkronizatu zinen azkenekoz", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "egunean zaude besteekin", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "egunean zaude nire beste gailuekin", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "sinkronizatu orain", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "sinkronizatu nire beste gailuekin", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "sinkronizatu besteekin", "lang": "eu-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}

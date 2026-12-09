@@ -1,0 +1,9 @@
+{"utterance": "avec quels appareils es-tu", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "avec quels appareils partages-tu", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "quels appareils ai-je", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "quand t'es-tu synchronisé pour la dernière fois", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "es-tu à jour avec les autres", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "es-tu à jour avec mes autres appareils", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "synchronise-toi maintenant", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "synchronise avec mes autres appareils", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "synchronise-toi avec les autres", "lang": "fr-FR", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}

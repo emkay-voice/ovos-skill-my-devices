@@ -1,0 +1,9 @@
+{"utterance": "mit welchen Geräten bist du zusammen", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "mit welchen Geräten teilst du", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "welche Geräte habe ich", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "wann hast du zuletzt abgeglichen", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "bist du auf dem gleichen Stand mit den anderen", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "bist du abgeglichen mit meinen anderen Geräten", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "gleich dich jetzt ab", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "gleiche mit meinen anderen Geräten ab", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "gleich dich mit den anderen ab", "lang": "de-DE", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}

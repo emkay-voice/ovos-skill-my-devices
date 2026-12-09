@@ -1,0 +1,9 @@
+{"utterance": "amb quins dispositius estàs", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "amb quins dispositius comparteixes", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "quins dispositius tinc", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "devices.intent", "machine_generated": true}
+{"utterance": "quan et vas sincronitzar per última vegada", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "estàs al dia amb els altres", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "estàs al dia amb els meus altres dispositius", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "last_sync.intent", "machine_generated": true}
+{"utterance": "sincronitza't ara", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "sincronitza't amb els meus altres dispositius", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
+{"utterance": "sincronitza't amb els altres", "lang": "ca-ES", "skill_id": "ovos-skill-my-devices.emkay-voice", "intent_label": "sync_now.intent", "machine_generated": true}
