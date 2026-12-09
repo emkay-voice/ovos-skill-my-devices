@@ -1,4 +1,4 @@
-# <img src='icon.png' width='50' height='50' style='vertical-align:bottom'/> My devices
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/main/icon.png' width='50' height='50' style='vertical-align:bottom'/> My devices
 
 Ask the assistant about the other devices it shares with – the work PC, the
 living room, the old tablet in the bedroom.
