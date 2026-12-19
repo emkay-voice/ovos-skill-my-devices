@@ -1,0 +1,13 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.sync.now:
+    when: has My Emkay sync now, when asked to
+  ovos.sync.status:
+    when: asks My Emkay which devices there are and when each last synced, to say it
+listens:
+  ovos.sync.now.response:
+    does: the answer to ovos.sync.now, which it asked
+  ovos.sync.status.response:
+    does: the answer to ovos.sync.status, which it asked
