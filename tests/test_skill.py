@@ -91,8 +91,9 @@ def test_offline_is_said_kindly(setup):
 
 
 def test_every_language_has_every_file_and_the_same_values():
-    langs = sorted(p.name for p in (ROOT / "locale").iterdir())
-    assert len(langs) == 14  # the 12 OVOS ones, plus Swedish and Norwegian Bokmål
+    # others come one file at a time from OVOS Localize and may be partial
+    langs = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+             "pt-BR", "pt-PT", "sv-SE"]
     english = {p.name: p.read_text() for p in (ROOT / "locale/en-US").iterdir()}
     for lang in langs:
         files = {p.name: p.read_text() for p in (ROOT / "locale" / lang).iterdir()}
